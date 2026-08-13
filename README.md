@@ -1,3 +1,24 @@
 # KNET-EX
 ENG ↓
-welcome to my project KNET-EX EXTERNAL, this in one of my cheat to cs2, cheat is fully external so its not krnel level cheat, cheat contains languages like C++ c#, also i cant provide you guys full code bcs its just beta rn :/ and i dont want you guys to cope my code, i only post this cs2 exe bcs my friend begged me to post it, :) and guys no its not a virus there is no point for e of makeing a virus when this code is ganna use my friends, and also bcs truly i never even traid to make a virus so i dont even know how to ake it in the file. okej lets go back to KNET-EX here i wil provide some foto's so that you can check legimisy also one mp4 for you guys, btw this cheat might be free like for soe time but i mihgt make it paid if its not gonna get big community bcs then i will just sell the codes. also :) updates will be aveible when some people wil messige me  or comment :) bcs other ways i wont be aible to find error, also i wil test cheat my self so if some peopule are still to leazy to comment and explain whats wrong :). also you guys will have to wait about 1/4 days if offsets wil update 
+# Welcome to KNET-EX EXTERNAL! ⬇️
+
+This is one of my cheats for CS2. The cheat is fully external, so it's not a kernel-level cheat, and it was built using languages like C++ and C#.
+
+I can't provide you guys with the full source code because it's just in beta right now `:/` and I don't want anyone to copy my code. I am only posting this CS2 `.exe` because my friend begged me to post it `:)`.
+
+### 🛡️ Is it a virus?
+And guys, no, it's not a virus! There is no point for me in making a virus when my friends are going to use this code. Truly, I've never even tried to make a virus, so I wouldn't even know how to put one in the file. 
+
+### 📸 Jpg
+Okay, let's get back to KNET-EX. Below, I will provide some photos so that you can check its legitimacy, as well as one `.mp4` video for you guys.
+---------------------------------------------------
+
+
+
+
+---------------------------------------------------
+
+### 📌 About & Updates
+* **About:** This cheat might be free for some time, but I might del if it doesn't build a big community (so if that happens, I will probably just end posting the code).
+* **How to help me:** Updates will be available when people message me or comment `:)`. Otherwise, I won't be able to find the errors. I will also test the cheat myself just in case some people are still too lazy to comment and explain what's wrong `:)`.
+* **If offsets update:** Please note that you guys will have to wait about 1 to 4 days for updates if the game offsets update.
