@@ -1,8 +1,11 @@
 # KNET-EX
-ENG ↓   PL |   RU |
-           ↓      |
-                  ↓
-
+<table>
+  <tr>
+    <td align="center"><b>ENG</b><br>↓</td>
+    <td align="center"><b>PL</b><br>↓</td>
+    <td align="center"><b>RU</b><br>↓</td>
+  </tr>
+</table>
                   
 # Welcome to KNET-EX EXTERNAL! ⬇️
 
